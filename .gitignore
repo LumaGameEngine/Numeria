@@ -1,0 +1,6 @@
+/target
+/dist/
+/build/gba/
+/build/dot_courier_gba/
+/projects/*/save/
+*.log
