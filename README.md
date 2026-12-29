@@ -1,19 +1,50 @@
 # Numeria Engine
 
+<div align="center">
+
 **1995 graphics. Modern engineering.**
 
 *Type a world. Play it.*
 
-Developed by **Flouzy Software — Research Engine 02**
+**Flouzy Software — Research Engine 02**
 
-| | |
-|---|---|
-| Version | 0.1.0 Alpha |
-| Status | Active research and development |
-| Language | Rust |
-| Scripting | Lua 5.4 |
-| Graphics architecture | NGE-V1 |
-| Current downloads | Linux x86_64, experimental Game Boy Advance demo |
+[![Rust](https://img.shields.io/badge/Rust-Orange-orange?logo=rust&logoColor=white)](Cargo.toml)
+[![Lua](https://img.shields.io/badge/Lua-5.4-2C2D72?logo=lua&logoColor=white)](LUA_GRAPHICS_GUIDE.md)
+[![NGE-V1](https://img.shields.io/badge/NGE--V1-Character%20Graphics-2563eb)](RESEARCH.md)
+[![CPU First](https://img.shields.io/badge/CPU--First-Renderer-16a34a)](docs/ENGINE_RUNTIME.md)
+[![Platform](https://img.shields.io/badge/Linux-x86__64%20%7C%20GBA-64748b)](docs/GBA_EXPORT.md)
+[![Itch.io](https://img.shields.io/badge/Download-Itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://princeflouz.itch.io/numeria-engine)
+[![Status](https://img.shields.io/badge/Status-0.1.0%20Alpha-f59e0b)](CHANGELOG.md)
+
+</div>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="screenshots/Numeria1.png">
+        <img src="screenshots/Numeria1.png" alt="Numeria Glyph Atlas and Graphics Laboratory" width="100%">
+      </a>
+      <sub><b>Graphics Laboratory</b><br>Glyph atlas, live viewport and render graph</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="screenshots/Numeria2.png">
+        <img src="screenshots/Numeria2.png" alt="Numeria light terrain simulation" width="100%">
+      </a>
+      <sub><b>Numerical Terrain</b><br>Animated world rendering from Lua</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="screenshots/Numeria3.png">
+        <img src="screenshots/Numeria3.png" alt="Numeria playable village scene" width="75%">
+      </a>
+      <br>
+      <sub><b>Playable Village</b><br>Character-grid scenes, dialogue and experimental runtime</sub>
+    </td>
+  </tr>
+</table>
 
 ## Overview
 
